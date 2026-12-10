@@ -10,8 +10,6 @@
   --sage-tint: #3c4536; /* dark green: tags, selection */
   --tag-text: #d3e2c6;
   --link: #b6c9a6; /* soft green links */
-  --button-bg: #a9bd99;
-  --button-text: #1f241c;
   --line: #48413a; /* soft brown hairlines */
   --shadow: rgba(0, 0, 0, 0.3);
 
@@ -79,20 +77,6 @@ a:hover {
   color: var(--ink);
 }
 
-.skip-link {
-  position: absolute;
-  left: 1rem;
-  top: -3rem;
-  padding: 0.5rem 0.9rem;
-  border-radius: 999px;
-  background: var(--ink);
-  color: var(--bg);
-  z-index: 10;
-}
-.skip-link:focus {
-  top: 1rem;
-}
-
 /*layout*/
 .container {
   max-width: 58rem;
@@ -148,27 +132,6 @@ a:hover {
   padding-bottom: 3rem;
 }
 
-.status {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin-bottom: 1.5rem;
-  padding: 0.35rem 0.9rem;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--ink-soft);
-  font-size: 0.9375rem;
-}
-
-.status-dot {
-  width: 0.55rem;
-  height: 0.55rem;
-  border-radius: 50%;
-  background: var(--sage);
-  box-shadow: 0 0 0 4px var(--sage-tint);
-}
-
 .hero h1 {
   margin: 0 0 0.4rem;
   font-family: var(--font-name);
@@ -184,12 +147,6 @@ a:hover {
   font-size: clamp(1.5rem, 4.5vw, 2.5rem);
   line-height: 1.1;
   color: var(--name);
-}
-
-.lede {
-  max-width: 36rem;
-  font-size: 1.25rem;
-  line-height: 1.55;
 }
 
 .hero-links {
@@ -218,11 +175,6 @@ a:hover {
 .button:hover {
   transform: translateY(-2px);
   border-color: var(--sage);
-}
-
-/*about*/
-.about-body {
-  max-width: 40rem;
 }
 
 /*cards*/
