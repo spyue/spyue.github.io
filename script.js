@@ -38,3 +38,11 @@ if (prefersReducedMotion || !("IntersectionObserver" in window)) {
 
   revealItems.forEach((el) => observer.observe(el));
 }
+
+// ---------- Open outside links in a new tab ----------
+document.querySelectorAll('a[href^="http"]').forEach((link) => {
+  if (link.hostname !== location.hostname) {
+    link.target = "_blank";
+    link.rel = "noopener";
+  }
+});

@@ -135,7 +135,10 @@ a:hover {
   text-decoration: none;
   transition: color 0.2s ease;
 }
-.site-header nav a:hover {
+/* .site-header nav a:hover { */
+/*   color: var(--ink); */
+/* } */
+.site-header nav a[aria-current="page"] {
   color: var(--ink);
 }
 
@@ -236,12 +239,30 @@ a:hover {
 
 /*projects*/
 .projects {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-  gap: 1.25rem;
+  --gap: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap);
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.projects > .project {
+  flex: 0 0 calc((100% - 2 * var(--gap)) / 3);
+}
+
+@media (max-width: 50rem) {
+  .projects > .project {
+    flex-basis: calc((100% - var(--gap)) / 2);
+  }
+}
+
+@media (max-width: 34rem) {
+  .projects > .project {
+    flex-basis: 100%;
+  }
 }
 
 .project {
@@ -285,8 +306,9 @@ a:hover {
 /*bullet list inside of project card */
 .features {
   margin: -0.25rem 0 1.25rem;
-  padding-left: 1.2rem;
+  padding-left: 0;
   list-style: disc;
+  list-style-position: inside;
   color: var(--ink-soft);
 }
 .features li {
@@ -310,6 +332,7 @@ code {
   display: flex;
   gap: 1.25rem;
   margin-top: auto;
+  padding-top: 0.5rem;
 }
 
 /*experience timeline*/
