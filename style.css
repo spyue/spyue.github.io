@@ -365,6 +365,13 @@ code {
   font-size: 0.9385rem;
   text-align: center;
 }
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 0.5rem;
+}
 
 /*animations*/
 .js .reveal {
