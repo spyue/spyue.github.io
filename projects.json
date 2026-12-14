@@ -1,0 +1,56 @@
+[
+  {
+    "name": "FileCove",
+    "status": "done",
+    "featured": true,
+    "description": "A locally hosted file share tool built entirely in java. (I use it for 'repos' with large sizes like my music catalog)",
+    "features": [
+      "recursive push",
+      "recursive pull",
+      "recursive ls for folders",
+      "version control",
+      "client device inboxes (direct file send between clients)"
+    ],
+    "url": "https://github.com/spyue/filecove"
+  },
+  {
+    "name": "Multi Host NixOS Setup",
+    "status": "done",
+    "featured": true,
+    "description": "My NixOS setup for my Desktop and Laptop",
+    "features": [
+      "flake+home manager setup",
+      "Easy setup on new devices",
+      "Machine specific settings",
+      "Custom quickshell wallpaper picker",
+      "Dynamic theme colors for multiple apps base on wallpaper",
+      "luks encryption",
+      "post drive decryption auto login into hyprlock"
+    ],
+    "url": "https://github.com/spyue/nixos-config"
+  },
+  {
+    "name": "habit.nvim",
+    "status": "done",
+    "featured": true,
+    "description": "A nvim plugin for tracking habits. habits are displayed as rows and days are columns.",
+    "features": [
+      "Insert a tracker template with \\hi",
+      "mark each task per day with \\hd",
+      "Bring up a stats menu with \\hs"
+    ],
+    "url": "https://github.com/spyue/habit.nvim",
+    "completed": "2026-11"
+  },
+  {
+    "name": "DirTree",
+    "status": "done",
+    "featured": false,
+    "description": "A very simple C tree viewer with custom visualizer using basic ascii characters",
+    "features": [
+      "dt command lists subfolders and their children similar to ls"
+    ],
+    "url": "https://github.com/spyue/dirtree",
+    "completed": "2026-11"
+  }
+]

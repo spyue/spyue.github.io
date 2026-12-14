@@ -26,6 +26,7 @@
       document.documentElement.classList.add("js");
     </script>
     <script src="script.js" defer></script>
+    <script src="render.js" defer></script>
   </head>
 
   <body>
@@ -62,85 +63,10 @@
 
         <section class="section" id="projects">
           <h2 class="reveal">Projects</h2>
-          <ul class="projects stagger">
-            <li class="card project reveal">
-              <h3>FileCove</h3>
-              <p>
-                A locally hosted file share tool built entirely in java. (I use
-                it for 'repos' with large sizes like my music catalog) includes
-                features like:
-              </p>
-              <ul class="features">
-                <li>recursive push</li>
-                <li>recursive pull</li>
-                <li>recursive ls for folders</li>
-                <li>version control</li>
-                <li>
-                  client device inboxes (direct file send between clients)
-                </li>
-              </ul>
-              <div class="project-links">
-                <a href="https://github.com/spyue/filecove"
-                  >FileCove's Github</a
-                >
-              </div>
-            </li>
-
-            <li class="card project reveal">
-              <h3>Multi Host NixOS Setup</h3>
-              <p>My NixOS setup for my Desktop and Laptop</p>
-              <ul class="features">
-                <li>flake+home manager setup</li>
-                <li>Easy setup on new devices</li>
-                <li>Machine specific settings</li>
-                <li>Custom quickshell wallpaper picker</li>
-                <li>
-                  Dynamic theme colors for multiple apps base on wallpaper
-                </li>
-                <li>luks encryption</li>
-                <li>post drive decryption auto login into hyprlock</li>
-              </ul>
-              <div class="project-links">
-                <a href="https://github.com/spyue/nixos-config"
-                  >NixOS-Config Github</a
-                >
-              </div>
-            </li>
-
-            <li class="card project reveal">
-              <h3>habit.nvim</h3>
-              <p>
-                A nvim plugin for tracking habits. habits are displayed as rows
-                and days are columns.
-              </p>
-              <ul class="features">
-                <li>Insert a tracker template with "\hi"</li>
-                <li>mark each task per day with "\hd"</li>
-                <li>Bring up a stats menu with "\hs"</li>
-              </ul>
-              <div class="project-links">
-                <a href="https://github.com/spyue/habit.nvim"
-                  >habit.nvim's Github</a
-                >
-              </div>
-            </li>
-
-            <li class="card project reveal">
-              <h3>DirTree</h3>
-              <p>
-                A very simple C tree viewer with custom visualizer using basic
-                ascii characters
-              </p>
-              <ul class="features">
-                <li>
-                  dt command lists subfolders and their children similar to ls
-                </li>
-              </ul>
-              <div class="project-links">
-                <a href="https://github.com/spyue/dirtree">dirtree's Github</a>
-              </div>
-            </li>
-          </ul>
+          <ul class="projects stagger" id="featured"></ul>
+          <p class="see-all-link reveal">
+            <a href="projects.html">See all projects</a>
+          </p>
         </section>
 
         <section class="section" id="school">

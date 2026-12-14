@@ -239,6 +239,11 @@ a:hover {
   margin-bottom: 1rem;
 }
 
+.see-all-link {
+  text-align: center;
+  padding: 1.5rem;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;
