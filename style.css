@@ -244,6 +244,17 @@ a:hover {
   padding: 1.5rem;
 }
 
+/* projects page: two per row */
+.projects.two-up > .project {
+  flex-basis: calc((100% - var(--gap)) / 2);
+}
+
+@media (max-width: 34rem) {
+  .projects.two-up > .project {
+    flex-basis: 100%;
+  }
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -290,6 +301,72 @@ code {
   gap: 1.25rem;
   margin-top: auto;
   padding-top: 0.5rem;
+}
+
+/*progress bars*/
+.progress {
+  margin: 0 0 1rem;
+}
+.progress-label {
+  margin: 0 0 0.4rem;
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+}
+.bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--sage-tint);
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: var(--sage);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 1s var(--ease) calc(var(--delay, 0s) + 0.3s);
+}
+.is-visible .bar-fill {
+  transform: scaleX(var(--value));
+}
+
+/*milestone checklist*/
+.milestones {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+}
+.milestones li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.3rem;
+}
+.milestones li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.45em;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  border: 2px solid var(--sage);
+}
+.milestones li.done {
+  color: var(--para);
+}
+.milestones li.done::before {
+  background: var(--sage);
+}
+
+/* hidden on screen, still read by screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /*experience timeline*/

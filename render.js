@@ -13,6 +13,32 @@ function el(tag, className, text) {
   return node;
 }
 
+// A label like "3 / 4 milestones" with a bar underneath.
+function progressBar(done, total, unit) {
+  const wrap = el("div", "progress");
+  wrap.append(el("p", "progress-label", `${done} / ${total} ${unit}`));
+
+  const bar = el("div", "bar");
+  bar.setAttribute("aria-hidden", "true"); // the label already says it in words
+  const fill = el("div", "bar-fill");
+  fill.style.setProperty("--value", total ? done / total : 0);
+  bar.append(fill);
+
+  wrap.append(bar);
+  return wrap;
+}
+
+// A checklist of milestones, filled dot for done, empty dot for not done.
+function milestoneList(milestones) {
+  const list = el("ul", "milestones");
+  milestones.forEach((m) => {
+    const item = el("li", m.done ? "done" : "", m.label);
+    if (m.done) item.append(el("span", "sr-only", " (done)"));
+    list.append(item);
+  });
+  return list;
+}
+
 // Builds one project card, matching your old hand-written HTML.
 function projectCard(project) {
   const card = el("li", "card project reveal");
@@ -26,6 +52,18 @@ function projectCard(project) {
     const list = el("ul", "features");
     project.features.forEach((f) => list.append(el("li", "", f)));
     card.append(list);
+  }
+
+  if (project.progress) {
+    const { done, total, unit } = project.progress;
+    card.append(progressBar(done, total, unit));
+  }
+
+  if (project.milestones) {
+    const done = project.milestones.filter((m) => m.done).length;
+    card.append(el("h4", "milestone-heading", "Roadmap:"));
+    card.append(milestoneList(project.milestones));
+    card.append(progressBar(done, project.milestones.length, "milestones"));
   }
 
   if (project.url) {
