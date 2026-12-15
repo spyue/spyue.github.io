@@ -255,6 +255,39 @@ a:hover {
   }
 }
 
+/*courses*/
+.course-next {
+  margin: 0 0 1rem;
+  font-weight: 700;
+  color: var(--para);
+}
+
+.course-progress {
+  margin-top: auto; /* keeps the bar at the bottom of each card */
+}
+
+/*completed courses*/
+.term-group {
+  margin-bottom: 1.5rem;
+}
+.term-group h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.0625rem;
+}
+.course-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.course-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+.course-list strong {
+  color: var(--para);
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;
