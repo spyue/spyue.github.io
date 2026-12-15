@@ -1,115 +1,104 @@
-<!doctype html>
+<!DOCTYPE <html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="canonical" href="https://spyue.dev/" />
-    <title>home</title>
+    <title>spyue</title>
     <meta
       name="description"
       content="spyue(Jack Woodland) | Math and Computer Science student @ Dalhousie University."
     />
 
-    <!-- Fonts, limelight for my name and atkinson hyperlegible for others -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Limelight&display=swap"
-      rel="stylesheet"
-    />
-
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 
-    <!-- use saved theme before page prints to avoid a flash of wrong collors -->
-    <script>
-      document.documentElement.classList.add("js");
-    </script>
-    <script src="script.js" defer></script>
-    <script src="render.js" defer></script>
+    <base target="_blank" />
   </head>
 
   <body>
-    <div class="container">
-      <header class="site-header">
-        <a class="wordmark" href="index.html" aria-label="Home">S|JW</a>
-        <nav aria-label="Main">
-          <a href="index.html" aria-current="page">Home</a>
-          <a href="projects.html">Projects</a>
-          <a href="education.html">Education</a>
-        </nav>
-      </header>
+    <header>
+      <a class="nav-link" href="index.html">S | JW</a>
+    </header>
 
-      <main id="main">
-        <section class="hero stagger" id="top">
-          <h1 class="reveal">spyue</h1>
-          <p class="subtitle reveal">(Jack Woodland)</p>
+    <main>
+      <h1>Spyue</h1>
+      <h2>(Jack Woodland)</h2>
+      <p>
+        <a href="https://github.com/spyue">my gihub</a>
+        |
+        <a href="https://www.linkedin.com/in/jackson-woodland-15880a35b"
+          >my linkedin</a
+        >
+      </p>
+      <h3>about</h3>
+      <p>
+        Hello I am Jack or spyue, I am a 4th year Math & Computer Science
+        student at Dalhousie University.
+      </p>
+      <p>
+        I enjoy small projects that allow me to either ease my use of my devices
+        or learn a thing or two.
+      </p>
+      <p>Currently I am learning:</p>
+      <ul>
+        <li>Lower level programming / OS customization</li>
+        <li>Game Dev</li>
+        <li>Docker for my server setup</li>
+        <li>C and Rust</li>
+        <li>Salesforce (trailblazer)</li>
+      </ul>
 
-          <ul class="hero-links reveal">
-            <li>
-              <a class="button button-primary" href="https://github.com/spyue"
-                >My Github</a
-              >
-            </li>
-            <li>
-              <a
-                class="button"
-                href="https://www.linkedin.com/in/jackson-woodland-15880a35b"
-                >My Linkedin</a
-              >
-            </li>
-          </ul>
-        </section>
+      <h3>current major goals</h3>
+      <ul>
+        <li>
+          Contribute to a major open source project (thinking Nix-pkgs right
+          now)
+        </li>
+        <li>Build a mini OS in rust</li>
+        <li>Graduate</li>
+        <li>Learn french</li>
+      </ul>
 
-        <section class="section" id="projects">
-          <h2 class="reveal">Projects</h2>
-          <ul class="projects stagger" id="featured"></ul>
-          <p class="see-all-link reveal">
-            <a href="projects.html">See all projects</a>
-          </p>
-        </section>
+      <h3>projects</h3>
 
-        <section class="section" id="school">
-          <h2 class="reveal">School</h2>
-          <ol class="timeline stagger">
-            <li class="reveal">
-              <p class="when">
-                <time datetime="2023-09">Sept, 2023</time> to present, (expected
-                grad: <time datetime="2027-08">August, 2027</time>)
-              </p>
-              <h3>B. Sc. Math &amp; Computer science, Dalhousie University</h3>
-              <p>
-                Main focus on computer science with mathmatical application.
-                Currently a part of a battery physics research team (PHX Group)
-              </p>
-            </li>
-          </ol>
-        </section>
+      <p><b>filecove:</b></p>
+      <p>Small git-style fileshare system featuring:</p>
+      <ul>
+        <li>Recursive push/pull</li>
+        <li>Recursive ls</li>
+        <li>Version control</li>
+        <li>Per-device inboxes (send files/folders to a specific device)</li>
+      </ul>
+      <p>
+        check out filecove github
+        <a href="https://github.com/spyue/filecove">here</a>
+      </p>
 
-        <section class="section" id="contact">
-          <div class="card contact-card reveal">
-            <h2>Contact</h2>
-            <p>
-              The best way to reach me is by email. Or discord for more casual
-              topics
-            </p>
-            <p class="contact-email">
-              <a href="mailto:spyue@proton.me">spyue@proton.me</a>
-            </p>
+      <p><b>NixOS Config:</b></p>
+      <p>
+        My custom NixOS config that I use between my devices, some features:
+      </p>
+      <ul>
+        <li>flake and home manager setup</li>
+        <li>Custom quickshell wallpaper picker</li>
+        <li>Matugen color config syncing based off of selected wallpaper</li>
+        <li>luks disk encryption</li>
+      </ul>
+      <p>Future features to build:</p>
+      <ul>
+        <li>custom quickshell boot and lock screen</li>
+      </ul>
+      <p>
+        check out my NixOS config
+        <a href="https://github.com/spyue/nixos-config">here</a>
+      </p>
+      <a href="projects.html" target="_self">View all projects here</a>
 
-            <p class="contact-discord">Discord: <strong>spyue</strong></p>
-            <p class="contact-discord">
-              please send a message with your question
-            </p>
-          </div>
-        </section>
-      </main>
-      <footer class="site-footer">
-        <p>
-          © <span id="year">2026</span> spyue (Jack Woodland). Written in HTML
-          and CSS.
-        </p>
-      </footer>
-    </div>
+      <h3>contact</h3>
+      <p><b>email</b></p>
+      <p>Email me at spyue@proton.me</p>
+      <p><b>discord</b></p>
+      <p>you can also shoot me a message @spyue</p>
+    </main>
   </body>
 </html>
